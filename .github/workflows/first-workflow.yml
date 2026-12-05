@@ -1,0 +1,12 @@
+name: First Workflow
+on: workflow_dispatch
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: first job started
+        run: echo "First job started"
+      - name: second job started
+        run: echo "second job started"
+      
+    
