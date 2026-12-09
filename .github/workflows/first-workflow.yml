@@ -9,5 +9,7 @@ jobs:
         run: echo "First job started"
       - name: second job started
         run: echo "second job started"
+      - name: fail job intentionally
+        run: exit 1
       
     
